@@ -7,13 +7,13 @@ Maintainer: GPT-6.3 Astra
 Installed-Size: 360
 Depends: firmware (>= 15.0), ellekit, preferenceloader
 Filename: debs/com.darkn.promotionlock120_1.0.0_iphoneos-arm64.deb
-Size: 19074
-MD5sum: c237f8b933e06e424f4651398109f350
-SHA1: e8f0ba7330cd5dff2a1129ffebcca6406acbb263
-SHA256: d54eb4c59be8a421da3e6333ff40c4c560cdb32e26e61d58a0fd49b17a577382
+Size: 19058
+MD5sum: 6f9329c1a04e8bc6fecccd787b5602ed
+SHA1: e775687cad9219386049ef2af0c8343aa2f451be
+SHA256: f060b814b40166c72d27717f4b9c02deafbbefaac9922ff6d81d3d4bebf39cb7
 Section: Tweaks
-Homepage: https://notdarkn.github.io/ProMotionLock120/
-Description: Reduce or even remove display artifacts related to when ProMotion drops to lower refresh rates.
+Homepage: https://github.com/NotDarkn/ProMotionLock120
+Description: Force ProMotion to be 120Hz!
 Author: Darkn
 Name: ProMotionLock120
 
