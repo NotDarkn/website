@@ -19,7 +19,9 @@ body {
 a{
     color:#cec5ff;
     margin-left: 5px;
-    margin-right: 5px
+    margin-right: 5px;
+    margin-top: 2.5px;
+    margin-bottom: 2.5px
 }
 
 img{
