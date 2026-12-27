@@ -1,0 +1,142 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "tintColor": "#8064D9",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Overview",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemSize": "{300,300}",
+          "itemCornerRadius": 12,
+          "screenshots": [
+            {
+              "url": "https://darkn.pages.dev/repo/assets/disabled.png",
+              "accessibilityText": "Without ProMotionLock120"
+            },
+            {
+              "url": "https://darkn.pages.dev/repo/assets/enabled.png",
+              "accessibilityText": "With ProMotionLock120"
+            }
+          ]
+        },
+        {
+          "text": "Without ProMotionLock120 · With ProMotionLock120",
+          "class": "DepictionLabelView",
+          "alignment": 1,
+          "fontSize": 13,
+          "fontWeight": "regular"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Watch the animated comparison",
+          "action": "https://github.com/NotDarkn/ProMotionLock120#purpose"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 10
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "ProMotionLock120",
+          "alignment": 1
+        },
+        {
+          "class": "DepictionLabelView",
+          "text": "Lock the ProMotion Display to always run at 120Hz.",
+          "fontWeight": "bold",
+          "fontSize": 16,
+          "alignment": 1
+        },
+        {
+          "title": "Purpose",
+          "class": "DepictionSubheaderView"
+        },
+        {
+          "markdown": "**ProMotionLock120** was developed to resolve display artifacts related to the ProMotion display where going to a lower refresh rate (_e.g. 60Hz_) would result in the screen artifacting at certain points of the screen (_see comparison below_). This was done through **making the screen always run at 120Hz.**",
+          "class": "DepictionMarkdownView"
+        },
+        {
+          "title": "How It Works",
+          "class": "DepictionSubheaderView"
+        },
+        {
+          "markdown": "**ProMotionLock120** works by constantly rendering a transparent 1×1 pixel Metal surface within SpringBoard at 120 FPS. This causes ProMotion to maintain a 120 Hz refresh rate, even when the screen is idle, preventing display artifacts related to lower refresh rates. When the display is off, rendering is automatically paused.",
+          "class": "DepictionMarkdownView"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Compatibility",
+      "views": [
+        {
+          "title": "Warning",
+          "class": "DepictionSubheaderView"
+        },
+        {
+          "markdown": "Testing was primarily done on an **iPad Pro 10.5-inch with iPadOS 17.7.11** with Dopamine. Compatibility is not guaranteed.",
+          "class": "DepictionMarkdownView"
+        },
+        {
+          "markdown": "- **iOS**: 15.0 and later.\n- **Hardware**: Devices with a ProMotion (120Hz) Display.\n- **Jailbreak**: Rootless only, Rootful is not supported.",
+          "class": "DepictionMarkdownView"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "About",
+      "views": [
+        {
+          "title": "Important",
+          "class": "DepictionSubheaderView"
+        },
+        {
+          "markdown": "This project is **entirely coded with AI.** Although I test and review the work to ensure that it works as intended, I want **you** to understand that this project was **not** developed by me, but rather **by GPT-6.3 Astra**. Please feel free to avoid this project if you are against AI. If you wish to improve upon the project, pull requests are always open.",
+          "class": "DepictionMarkdownView"
+        },
+        {
+          "title": "Regarding AI",
+          "class": "DepictionSubheaderView"
+        },
+        {
+          "markdown": "My device was experiencing display artifacts for a while. I don't plan on making iOS tweaks, and I don't code with Objective-C, so AI was used to develop a tweak for my issue. I hope with releasing this, it can be a solution for others that experience this niche issue, but I also want to make it **VERY** clear that I am not an iOS tweak developer and that this was developed entirely with AI.",
+          "class": "DepictionMarkdownView"
+        },
+        {
+          "title": "License",
+          "class": "DepictionSubheaderView"
+        },
+        {
+          "markdown": "**ProMotionLock120** is licensed under the [MIT License](https://github.com/NotDarkn/ProMotionLock120/blob/main/LICENSE).",
+          "class": "DepictionMarkdownView"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Source code and README",
+          "action": "https://github.com/NotDarkn/ProMotionLock120"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "View the MIT license",
+          "action": "https://github.com/NotDarkn/ProMotionLock120/blob/main/LICENSE"
+        },
+        {
+          "class": "DepictionTableButtonView",
+          "title": "Join the Discord community",
+          "action": "https://discord.gg/ER8saRhYpgQ"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+repo/scripts/build-repo.sh text eol=lf
+repo/packages/Packages -text
+repo/Release -text
+repo/debs/*.deb binary
+repo/depiction.json text eol=lf

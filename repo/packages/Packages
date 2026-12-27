@@ -1,0 +1,19 @@
+Package: com.darkn.promotionlock120
+SileoDepiction: https://darkn.pages.dev/repo/depiction.json
+Icon: https://darkn.pages.dev/repo/assets/icon.png
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Maintainer: GPT-6.3 Astra
+Installed-Size: 360
+Depends: firmware (>= 15.0), ellekit, preferenceloader
+Filename: debs/com.darkn.promotionlock120_1.0.0_iphoneos-arm64.deb
+Size: 19074
+MD5sum: c237f8b933e06e424f4651398109f350
+SHA1: e8f0ba7330cd5dff2a1129ffebcca6406acbb263
+SHA256: d54eb4c59be8a421da3e6333ff40c4c560cdb32e26e61d58a0fd49b17a577382
+Section: Tweaks
+Homepage: https://notdarkn.github.io/ProMotionLock120/
+Description: Reduce or even remove display artifacts related to when ProMotion drops to lower refresh rates.
+Author: Darkn
+Name: ProMotionLock120
+

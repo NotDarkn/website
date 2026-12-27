@@ -1,0 +1,41 @@
+name: Sync Sileo repository
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 7 * * *'
+permissions:
+  contents: write
+concurrency: sync-sileo
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Fetch latest ProMotionLock120 release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download --repo NotDarkn/ProMotionLock120 --pattern '*iphoneos-arm64.deb' --dir "$RUNNER_TEMP/packages"
+      - name: Build with the website's assets and depiction
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y dpkg-dev imagemagick
+          cp -r repo/assets repo/depiction.json "$RUNNER_TEMP/"
+          (cd "$RUNNER_TEMP" && bash "$GITHUB_WORKSPACE/repo/scripts/build-repo.sh")
+      - name: Publish generated files
+        run: |
+          output="$RUNNER_TEMP/_site"
+          for folder in debs packages; do
+            rsync -a --delete "$output/$folder/" "repo/$folder/"
+          done
+          cp "$output"/assets/CydiaIcon*.png repo/assets/
+          git add -f -A repo/debs repo/packages repo/assets/CydiaIcon*.png
+          if git diff --cached --quiet; then exit 0; fi
+          cp "$output/Release" repo/Release
+          git add repo/Release
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore(repo): refresh tweak repository'
+          git push origin HEAD:main
