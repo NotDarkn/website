@@ -11,7 +11,12 @@ export async function publishRepo({ dir }) {
   const copy = (from, to = from) =>
     cp(join(source, from), join(target, to), { recursive: true });
 
-  for (const entry of ["debs", "depiction.json", "Release"]) await copy(entry);
+  for (const entry of [
+    "debs",
+    "depiction.json",
+    "sileo-featured.json",
+    "Release"
+  ]) await copy(entry);
   await cp(join(source, "assets"), join(target, "assets"), {
     recursive: true,
     filter: path => !/CydiaIcon(?:@[23]x)?\.png$/.test(path),
