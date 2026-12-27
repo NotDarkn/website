@@ -63,7 +63,7 @@
           "class": "DepictionSubheaderView"
         },
         {
-          "markdown": "**ProMotionLock120** was developed to resolve display artifacts related to the ProMotion display where going to a lower refresh rate (_e.g. 60Hz_) would result in the screen artifacting at certain points of the screen (_see comparison below_). This was done through **making the screen always run at 120Hz.**",
+          "markdown": "**ProMotionLock120** was developed to resolve display artifacts related to the ProMotion display where going to a lower refresh rate (_e.g. 60Hz_) would result in the screen artifacting at certain points of the screen (_see comparison above_). This was done through **making the screen always run at 120Hz.**",
           "class": "DepictionMarkdownView"
         },
         {
