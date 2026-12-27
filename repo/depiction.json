@@ -2,6 +2,7 @@
   "class": "DepictionTabView",
   "minVersion": "0.4",
   "tintColor": "#8064D9",
+  "headerImage": "https://darkn.pages.dev/repo/assets/banner-alt.png",
   "tabs": [
     {
       "class": "DepictionStackView",
