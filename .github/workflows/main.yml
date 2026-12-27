@@ -10,12 +10,12 @@ jobs:
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@latest
+        uses: actions/checkout@v7
         with:
           fetch-depth: 1
 
       - name: Setup Bun.sh
-        uses: oven-sh/setup-bun@latest
+        uses: oven-sh/setup-bun@v2
 
       - name: Update dependencies
         run: |
